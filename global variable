@@ -1,0 +1,7 @@
+a=2
+b=8
+c=a+b
+def add():
+	print('local:',c)
+add()
+print('global:',c)

@@ -1,0 +1,7 @@
+sentence = input("Enter sentence: ")
+longest = max(sentence.split(),key=len)
+length=len(longest)
+pos =sentence.index(longest)
+print("Longest word is: ", longest)
+print("And its length is: ", length)
+print("And its position is",pos)

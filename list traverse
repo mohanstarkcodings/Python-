@@ -1,0 +1,3 @@
+my_list=['f','u','c','k']
+for traverse in my_list:
+	print(traverse,end='')

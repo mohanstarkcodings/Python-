@@ -1,0 +1,5 @@
+my_dictionary={1:'Tony',2:'banner',3:'captain america'}
+my_dictionary[4]='nathasha'
+for traverse in my_dictionary:
+	print(my_dictionary[traverse],end=',   ')
+	

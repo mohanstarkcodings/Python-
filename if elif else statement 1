@@ -1,0 +1,8 @@
+a=int(input('enter the number:'))
+x='Rahul'
+if a>=30:
+	print(x,'is eligible for voting')
+elif a<=18:
+	print(x,'is not eligible for voting')
+else:
+	print(x,'will stay at home')

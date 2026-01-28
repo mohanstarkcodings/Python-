@@ -1,0 +1,12 @@
+a=int(input('enter the number:'))
+x='Rahul'
+if a<=30:
+	print(x,'is F Grade')
+elif a>=90:
+	print(x,'is A Grade')
+elif a>=80:
+	print(x,'is B Grade')
+elif a>=70:
+	print(x,'is a C Grade')
+else:
+	print(x,'is a E Grade')

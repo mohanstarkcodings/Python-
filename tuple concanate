@@ -1,0 +1,5 @@
+tuple1=('l,')
+tuple2=('l,o,v,e,')
+tuple3=('y,o,u')
+my_tuple=tuple1+tuple2+tuple3
+print(my_tuple)

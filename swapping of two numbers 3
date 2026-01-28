@@ -1,0 +1,7 @@
+x=5
+y=7
+print('before swapping:',x,y)
+z=x
+x=y
+y=z
+print('after swapping:',x,y)

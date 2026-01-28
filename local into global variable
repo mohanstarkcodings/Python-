@@ -1,0 +1,7 @@
+
+def add(a,b):
+	global c
+	c=a+b
+	print(c)
+add(2,3)
+print(c)

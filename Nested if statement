@@ -1,0 +1,8 @@
+n=int(input('Enter the number:'))
+if n>=45:
+	if (n==100):
+		print('centum')
+	else:
+		print('pass')
+else:
+	print('fail')

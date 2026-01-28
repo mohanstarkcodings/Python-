@@ -1,0 +1,8 @@
+avengers={'tony':'ironman','banner':'hulk','steve':'captain america'}
+dk={'all rounder':'superman','fast':'flash','rich':'batman'}
+print(avengers.items())
+print(avengers.keys())
+print(avengers.values())
+print(avengers.get('tony'))
+print(len(avengers))
+print(avengers.clear())

@@ -1,0 +1,5 @@
+my_dictionary={'iron man':'Tony','hulk':'banner','steve rogers':'captain america'}
+print('iron man' in my_dictionary)
+print('hulk' not in my_dictionary)
+print('captain america' in my_dictionary)
+print('steve rogers' not in my_dictionary)

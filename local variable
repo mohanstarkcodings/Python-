@@ -1,0 +1,7 @@
+
+def add(a,b):
+	c=a+b
+	print(c)
+add(2,3)
+# try to acces the local variable outside the function
+print(c)

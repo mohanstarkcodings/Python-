@@ -1,0 +1,4 @@
+my_dictionary={1:'Tony',2:'banner',3:'captain america'}
+my_dictionary.pop(2)
+for traverse in my_dictionary:
+	print(my_dictionary)
